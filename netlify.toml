@@ -1,2 +1,7 @@
-  [build]
-    publish = "."  
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/bootcamp.html"
+  status = 200
