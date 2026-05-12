@@ -6,7 +6,7 @@ Internal training website for the **Advanced SRX Firewall Bootcamp** — a 3-day
 
 | | |
 |---|---|
-| **Dates** | May 26–28, 2026 · or June 2–4, 2026 (tentative) |
+| **Dates** | June 2–4, 2026 |
 | **Location** | HPE Singapore — 1 Depot Close, Singapore 109841 |
 | **Format** | In-person · Hands-on labs (JCL and CloudShare) |
 | **Seats** | Limited to 10 engineers |
@@ -24,7 +24,6 @@ Internal training website for the **Advanced SRX Firewall Bootcamp** — a 3-day
 
 ```
 srx-bootcamp/
-├── index.html        # Landing / overview page
 ├── bootcamp.html     # Full bootcamp page (agenda, prereqs, venue, registration)
 ├── netlify.toml      # Netlify deployment config
 └── README.md
@@ -32,11 +31,9 @@ srx-bootcamp/
 
 ## Viewing Locally
 
-No build step required — open either HTML file directly in a browser:
+No build step required — open the HTML file directly in a browser:
 
 ```bash
-open index.html
-# or
 open bootcamp.html
 ```
 
